@@ -1,6 +1,8 @@
 
 # SF Pro Display als Systemschrift unter Windows 11
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/zHqg7uDzJZ)
+
 Dieses Repository installiert **SF Pro Display** (Apple) als Systemschrift unter Windows 11 und ersetzt die Standard-Schriftart **Segoe UI**.
 
 ## ✅ Enthalten
